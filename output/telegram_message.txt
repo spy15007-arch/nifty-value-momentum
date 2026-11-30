@@ -2,31 +2,84 @@
 NIFTY 50 + NEXT 50 + MIDCAP 150 + SMALLCAP 250
 📅 DAILY-TIMEFRAME SCAN | BTST / SWING — NOT AN INTRADAY SIGNAL
 
-📊 MARKET SENTIMENT: MIXED / NEUTRAL | Nifty 50 -1.07% | Stocks above 20-DMA 81% | above 50-DMA 96%
-⚖️ RISK MODE: SELECTIVE — reduce planned risk and demand confirmation.
+📊 MARKET SENTIMENT: BULLISH | Nifty 50 +1.42% | Stocks above 20-DMA 64% | above 50-DMA 60%
+✅ RISK MODE: NORMAL — still require entry and volume discipline.
 
 🎯 ACTIONABLE SETUPS
 
-NO HIGH-QUALITY SETUP TODAY.
+🔥 #1 <b>BOSCHLTD</b> — BREAKOUT
+Score 78 | Sector 70 | RSI-14 68 | +5.7% vs 20-DMA
+PRICE ₹52500.00 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹52212.62–₹53262.12
+Ideal ₹52737.37 | SL ₹50644.82
+Risk/share ₹2092.55 | SL distance 4.0%
+T1 ₹55876.21 | T2 ₹57968.76
+T3 ₹60061.31 | T4 ₹63200.14
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
-Market/stock conditions do not
-justify a fresh trade.
+⭐ #2 <b>DIVISLAB</b> — PRE-BREAKOUT
+Score 78 | Sector 95 | RSI-14 73 | +7.2% vs 20-DMA
+PRICE ₹11775.50 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹11764.88–₹11942.24
+Ideal ₹11847.65 | SL ₹11193.66
+Risk/share ₹653.99 | SL distance 5.5%
+T1 ₹12828.63 | T2 ₹13482.62
+T3 ₹14136.60 | T4 ₹15117.58
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
-NO-TRADE IS A VALID SIGNAL.
+🔥 #3 <b>GLAND</b> — BREAKOUT
+Score 75 | Sector 95 | RSI-14 69 | +6.0% vs 20-DMA
+PRICE ₹3463.80 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹3411.86–₹3480.43
+Ideal ₹3446.14 | SL ₹3300.79
+Risk/share ₹145.35 | SL distance 4.2%
+T1 ₹3664.17 | T2 ₹3809.52
+T3 ₹3954.87 | T4 ₹4172.90
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+
+🔥 #4 <b>SANSERA</b> — BREAKOUT
+Score 75 | Sector 70 | RSI-14 62 | +5.9% vs 20-DMA
+PRICE ₹4837.20 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹4825.65–₹4922.65
+Ideal ₹4874.15 | SL ₹4535.68
+Risk/share ₹338.47 | SL distance 6.9%
+T1 ₹5381.86 | T2 ₹5720.33
+T3 ₹6058.80 | T4 ₹6566.50
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+
+🔥 #5 <b>CDSL</b> — BREAKOUT
+Score 73 | Sector 45 | RSI-14 69 | +6.3% vs 20-DMA
+PRICE ₹1478.00 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹1477.38–₹1507.07
+Ideal ₹1492.22 | SL ₹1410.05
+Risk/share ₹82.17 | SL distance 5.5%
+T1 ₹1615.49 | T2 ₹1697.66
+T3 ₹1779.83 | T4 ₹1903.09
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+
+⭐ #6 <b>CRAFTSMAN</b> — PRE-BREAKOUT
+Score 69 | Sector 70 | RSI-14 70 | +9.0% vs 20-DMA
+PRICE ₹12152.00 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹12148.95–₹12332.10
+Ideal ₹12234.42 | SL ₹11514.29
+Risk/share ₹720.13 | SL distance 5.9%
+T1 ₹13314.62 | T2 ₹14034.76
+T3 ₹14754.89 | T4 ₹15835.09
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
 👀 WATCH
 
-#1 <b>ICICIBANK</b> | PRE-BREAKOUT | Score 70 | Price ₹1593.40 | WAIT BELOW ZONE | Zone ₹1643.74–₹1668.52
+#1 <b>PETRONET</b> | PRE-BREAKOUT | Score 80 | Price ₹331.40 | WAIT BELOW ZONE | Zone ₹334.62–₹339.66
 
-#2 <b>KOTAKBANK</b> | PRE-BREAKOUT | Score 68 | Price ₹500.00 | WAIT BELOW ZONE | Zone ₹518.89–₹526.72
+#2 <b>MANKIND</b> | WATCH | Score 74 | Price ₹2700.00 | WAIT BELOW ZONE | Zone ₹2700.43–₹2741.14
 
-#3 <b>HCLTECH</b> | WATCH | Score 65 | Price ₹1424.10 | WAIT BELOW ZONE | Zone ₹1461.65–₹1483.69
+#3 <b>EMCURE</b> | PRE-BREAKOUT | Score 79 | Price ₹2319.70 | WAIT BELOW ZONE | Zone ₹2389.99–₹2426.02
 
-#4 <b>TRENT</b> | WATCH | Score 62 | Price ₹3273.00 | WAIT BELOW ZONE | Zone ₹3333.15–₹3383.40
+#4 <b>RADICO</b> | WATCH | Score 72 | Price ₹4759.80 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹4723.27–₹4794.47
 
-#5 <b>HDFCBANK</b> | WATCH | Score 62 | Price ₹857.25 | WAIT BELOW ZONE | Zone ₹867.24–₹880.32
+#5 <b>ANANDRATHI</b> | WATCH | Score 71 | Price ₹2446.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹2432.78–₹2469.45
 
-Qualified: 0 | Watch: 8
+Qualified: 6 | Watch: 103
 
 Quality + Value + Trend + Momentum
 Base + Volume + Relative Strength
@@ -35,21 +88,21 @@ Fresh buying only inside the stated range.
 Do not chase above the range.
 🌱 EARLY BASE RADAR — OBSERVE, NOT A BUY SIGNAL
 
-#1 TRENT | EARLY BASE | Price ₹3273.00 | 20D resistance ₹3349.90 | Trigger ₹3356.60 | 2.3% below resistance | RSI 65 | +4.0% vs 20-DMA | Radar 75 | 5D/20D vol 0.89x | Up/down vol 2.80x
+#1 ACUTAAS | EARLY BASE | Price ₹4069.60 | 20D resistance ₹4134.00 | Trigger ₹4142.27 | 1.6% below resistance | RSI 64 | +3.3% vs 20-DMA | Radar 81 | 5D/20D vol 1.06x | Up/down vol 1.55x
 
-#2 BAJFINANCE | EARLY BASE | Price ₹1080.00 | 20D resistance ₹1148.00 | Trigger ₹1150.30 | 5.9% below resistance | RSI 55 | +1.5% vs 20-DMA | Radar 70 | 5D/20D vol 0.87x | Up/down vol 2.45x
+#2 MANKIND | EARLY BASE | Price ₹2700.00 | 20D resistance ₹2714.00 | Trigger ₹2719.43 | 0.5% below resistance | RSI 66 | +3.5% vs 20-DMA | Radar 80 | 5D/20D vol 0.88x | Up/down vol 1.72x
 
-#3 HCLTECH | EARLY BASE | Price ₹1424.10 | 20D resistance ₹1469.00 | Trigger ₹1471.94 | 3.1% below resistance | RSI 58 | +1.9% vs 20-DMA | Radar 70 | 5D/20D vol 1.18x | Up/down vol 1.44x
+#3 RKFORGE | EARLY BASE | Price ₹778.70 | 20D resistance ₹804.00 | Trigger ₹805.61 | 3.1% below resistance | RSI 60 | +4.7% vs 20-DMA | Radar 80 | 5D/20D vol 0.50x | Up/down vol 1.86x
 
-#4 ULTRACEMCO | EARLY BASE | Price ₹12578.00 | 20D resistance ₹12988.00 | Trigger ₹13013.98 | 3.2% below resistance | RSI 62 | +3.0% vs 20-DMA | Radar 67 | 5D/20D vol 1.11x | Up/down vol 2.54x
+#4 TRENT | EARLY BASE | Price ₹3323.00 | 20D resistance ₹3349.90 | Trigger ₹3356.60 | 0.8% below resistance | RSI 67 | +4.8% vs 20-DMA | Radar 80 | 5D/20D vol 0.81x | Up/down vol 3.43x
 
-#5 BHARTIARTL | EARLY BASE | Price ₹2067.90 | 20D resistance ₹2172.90 | Trigger ₹2177.25 | 4.8% below resistance | RSI 53 | -1.0% vs 20-DMA | Radar 67 | 5D/20D vol 0.64x | Up/down vol 1.90x
+#5 SONACOMS | EARLY BASE | Price ₹917.00 | 20D resistance ₹934.90 | Trigger ₹936.77 | 1.9% below resistance | RSI 62 | +1.7% vs 20-DMA | Radar 78 | 5D/20D vol 1.27x | Up/down vol 0.98x
 
-#6 SBIN | EARLY BASE | Price ₹1123.90 | 20D resistance ₹1181.60 | Trigger ₹1183.96 | 4.9% below resistance | RSI 66 | +5.3% vs 20-DMA | Radar 66 | 5D/20D vol 0.68x | Up/down vol 3.29x
+#6 FEDERALBNK | EARLY BASE | Price ₹367.80 | 20D resistance ₹376.20 | Trigger ₹376.95 | 2.2% below resistance | RSI 62 | +3.9% vs 20-DMA | Radar 78 | 5D/20D vol 1.32x | Up/down vol 2.07x
 
-#7 M&M | EARLY BASE | Price ₹3450.00 | 20D resistance ₹3570.00 | Trigger ₹3577.14 | 3.4% below resistance | RSI 64 | +5.4% vs 20-DMA | Radar 64 | 5D/20D vol 0.79x | Up/down vol 3.51x
+#7 PVRINOX | EARLY BASE | Price ₹1644.20 | 20D resistance ₹1747.00 | Trigger ₹1750.49 | 5.9% below resistance | RSI 58 | +1.3% vs 20-DMA | Radar 78 | 5D/20D vol 0.80x | Up/down vol 2.12x
 
-#8 HDFCBANK | EARLY BASE | Price ₹857.25 | 20D resistance ₹871.60 | Trigger ₹873.34 | 1.6% below resistance | RSI 71 | +8.5% vs 20-DMA | Radar 58 | 5D/20D vol 1.27x | Up/down vol 3.37x
+#8 DLF | EARLY BASE | Price ₹803.90 | 20D resistance ₹815.40 | Trigger ₹817.03 | 1.4% below resistance | RSI 76 | +5.8% vs 20-DMA | Radar 78 | 5D/20D vol 1.01x | Up/down vol 2.35x
 
 Wait for a closing breakout with strong volume confirmation.
 No entry, stop-loss or target is issued at the early-base stage.
