@@ -31,7 +31,7 @@ def build_breakout_stages(diagnostics: pd.DataFrame):
         "momentum_raw", "relative_strength", "sector_score",
         "quality_score", "fundamental_coverage", "quality_coverage",
         "avg_traded_value_20d", "volume_ratio", "rsi14",
-        "extension20_pct", "atr_pct", "ranking_score",
+        "extension20_pct", "breakout_extension_pct", "atr_pct", "ranking_score",
     ]:
         df[col] = _num(df, col)
 
