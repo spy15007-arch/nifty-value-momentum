@@ -1072,7 +1072,7 @@ def run():
             "entry_extension_penalty", "trend_raw",
             "momentum_raw", "relative_strength", "sector_score",
             "quality_score", "fundamental_coverage", "quality_coverage",
-            "dist20res", "range10_pct", "range20_pct",
+            "dist20res", "high20", "high20_prev", "close_prev", "close_position", "range10_pct", "range20_pct",
             "avg_traded_value_20d", "liquidity_ok",
             "volume_ratio", "volume_dryup_ratio", "up_down_volume_ratio",
             "rsi14", "rsi14_prev", "rsi14_change", "extension20_pct",
