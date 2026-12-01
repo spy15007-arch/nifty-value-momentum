@@ -521,6 +521,10 @@ OUTPUT_COLUMNS = [
 
     "dist52",
     "dist20res",
+    "high20",
+    "high20_prev",
+    "close_prev",
+    "close_position",
 
     "atr_pct",
     "volume_ratio",
