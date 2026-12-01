@@ -154,6 +154,10 @@ def indicators(df):
     x["vol6m"] = close.pct_change().rolling(126).std() * np.sqrt(252)
 
     x["high20"] = high.rolling(20).max().shift(1)
+    x["high20_prev"] = x["high20"].shift(1)
+    x["close_prev"] = close.shift(1)
+    candle_range = (high - low).replace(0, np.nan)
+    x["close_position"] = ((close - low) / candle_range).clip(0, 1)
     x["high52"] = high.rolling(252).max()
     x["dist52"] = (x["high52"] - close) / x["high52"]
     x["dist20res"] = (x["high20"] - close) / x["high20"]
@@ -215,6 +219,9 @@ def latest_metrics(x):
         "dist52": float(row["dist52"]),
         "dist20res": float(row["dist20res"]),
         "high20": float(row["high20"]),
+        "high20_prev": float(row["high20_prev"]) if pd.notna(row["high20_prev"]) else np.nan,
+        "close_prev": float(row["close_prev"]) if pd.notna(row["close_prev"]) else np.nan,
+        "close_position": float(row["close_position"]) if pd.notna(row["close_position"]) else np.nan,
         "avg_traded_value_20d": (
             float(row["avg_traded_value_20d"])
             if pd.notna(row["avg_traded_value_20d"])
