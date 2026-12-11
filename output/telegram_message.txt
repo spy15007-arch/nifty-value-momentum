@@ -2,44 +2,34 @@
 NIFTY 50 + NEXT 50 + MIDCAP 150 + SMALLCAP 250
 📅 DAILY-TIMEFRAME SCAN | BTST / SWING — NOT AN INTRADAY SIGNAL
 
-📊 MARKET SENTIMENT: MIXED / NEUTRAL | Nifty 50 -0.91% | Stocks above 20-DMA 49% | above 50-DMA 59%
-⚖️ RISK MODE: SELECTIVE — reduce planned risk and demand confirmation.
+📊 MARKET SENTIMENT: BULLISH | Nifty 50 +0.87% | Stocks above 20-DMA 47% | above 50-DMA 59%
+✅ RISK MODE: NORMAL — still require entry and volume discipline.
 
 🎯 ACTIONABLE SETUPS
 
-🔥 #1 <b>ETERNAL</b> — BREAKOUT
-Score 77 | Sector 79 | RSI-14 73 | +8.7% vs 20-DMA
-PRICE ₹406.40 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹403.62–₹411.73
-Ideal ₹407.68 | SL ₹390.15
-Risk/share ₹17.53 | SL distance 4.3%
-T1 ₹433.97 | T2 ₹451.49
-T3 ₹469.02 | T4 ₹495.31
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
-
-🔥 #2 <b>SAILIFE</b> — BREAKOUT
-Score 76 | Sector 92 | RSI-14 77 | +9.1% vs 20-DMA
-PRICE ₹2034.00 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹2021.14–₹2061.77
-Ideal ₹2041.46 | SL ₹1949.00
-Risk/share ₹92.45 | SL distance 4.5%
-T1 ₹2180.14 | T2 ₹2272.59
-T3 ₹2365.04 | T4 ₹2503.72
+⭐ #1 <b>MAHABANK</b> — PRE-BREAKOUT
+Score 75 | Sector 46 | RSI-14 73 | +8.5% vs 20-DMA
+PRICE ₹106.95 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹106.60–₹108.21
+Ideal ₹107.35 | SL ₹101.18
+Risk/share ₹6.17 | SL distance 5.8%
+T1 ₹116.62 | T2 ₹122.79
+T3 ₹128.97 | T4 ₹138.23
 R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
 👀 WATCH
 
-#1 <b>GAIL</b> | WATCH | Score 80 | Price ₹201.29 | WAIT BELOW ZONE | Zone ₹201.98–₹205.03
+#1 <b>GAIL</b> | PRE-BREAKOUT | Score 78 | Price ₹200.88 | WAIT BELOW ZONE | Zone ₹201.98–₹205.03
 
-#2 <b>PETRONET</b> | PRE-BREAKOUT | Score 76 | Price ₹344.50 | WAIT BELOW ZONE | Zone ₹345.91–₹351.13
+#2 <b>MOTILALOFS</b> | WATCH | Score 75 | Price ₹1291.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹1284.45–₹1303.81
 
-#3 <b>MOTILALOFS</b> | PRE-BREAKOUT | Score 76 | Price ₹1279.60 | WAIT BELOW ZONE | Zone ₹1284.45–₹1303.81
+#3 <b>MCX</b> | PRE-BREAKOUT | Score 77 | Price ₹4097.00 | WAIT BELOW ZONE | Zone ₹4158.01–₹4220.69
 
-#4 <b>KPRMILL</b> | WATCH | Score 77 | Price ₹1249.90 | WAIT BELOW ZONE | Zone ₹1270.62–₹1289.77
+#4 <b>NH</b> | WATCH | Score 73 | Price ₹2110.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹2108.41–₹2140.19
 
-#5 <b>CUPID</b> | WATCH | Score 80 | Price ₹471.00 | LATE-STAGE — WAIT FOR RESET | Zone ₹467.60–₹474.65
+#5 <b>COFORGE</b> | PRE-BREAKOUT | Score 75 | Price ₹2268.90 | WAIT BELOW ZONE | Zone ₹2270.59–₹2304.82
 
-Qualified: 2 | Watch: 88
+Qualified: 1 | Watch: 94
 
 Quality + Value + Trend + Momentum
 Base + Volume + Relative Strength
@@ -48,32 +38,32 @@ Fresh buying only inside the stated range.
 Do not chase above the range.
 🌱 EARLY BASE RADAR — OBSERVE, NOT A BUY SIGNAL
 
-#1 ANANDRATHI | EARLY BASE | Price ₹2432.50 | 20D resistance ₹2478.40 | Trigger ₹2483.36 | 1.9% below resistance | RSI 66 | +1.1% vs 20-DMA | Radar 87 | 5D/20D vol 0.92x | Up/down vol 2.76x
+#1 ANANDRATHI | EARLY BASE | Price ₹2433.70 | 20D resistance ₹2478.40 | Trigger ₹2483.36 | 1.8% below resistance | RSI 67 | +1.0% vs 20-DMA | Radar 86 | 5D/20D vol 0.93x | Up/down vol 2.52x
 
-#2 INDHOTEL | EARLY BASE | Price ₹906.35 | 20D resistance ₹934.10 | Trigger ₹935.97 | 3.0% below resistance | RSI 59 | +0.7% vs 20-DMA | Radar 83 | 5D/20D vol 0.72x | Up/down vol 1.62x
+#2 DLF | EARLY BASE | Price ₹799.35 | 20D resistance ₹816.00 | Trigger ₹817.63 | 2.0% below resistance | RSI 62 | +1.3% vs 20-DMA | Radar 84 | 5D/20D vol 0.81x | Up/down vol 1.68x
 
-#3 PVRINOX | EARLY BASE | Price ₹1679.00 | 20D resistance ₹1747.00 | Trigger ₹1750.49 | 3.9% below resistance | RSI 59 | +0.4% vs 20-DMA | Radar 83 | 5D/20D vol 0.83x | Up/down vol 1.58x
+#3 PPLPHARMA | EARLY BASE | Price ₹259.30 | 20D resistance ₹260.77 | Trigger ₹261.29 | 0.6% below resistance | RSI 68 | +5.7% vs 20-DMA | Radar 83 | 5D/20D vol 0.72x | Up/down vol 0.94x
 
-#4 UNOMINDA | EARLY BASE | Price ₹1413.50 | 20D resistance ₹1456.50 | Trigger ₹1459.41 | 3.0% below resistance | RSI 62 | +1.7% vs 20-DMA | Radar 82 | 5D/20D vol 0.67x | Up/down vol 2.14x
+#4 AEGISVOPAK | EARLY BASE | Price ₹312.15 | 20D resistance ₹317.90 | Trigger ₹318.54 | 1.8% below resistance | RSI 70 | +6.5% vs 20-DMA | Radar 79 | 5D/20D vol 1.09x | Up/down vol 3.56x
 
-#5 PPLPHARMA | EARLY BASE | Price ₹257.13 | 20D resistance ₹260.77 | Trigger ₹261.29 | 1.4% below resistance | RSI 67 | +5.1% vs 20-DMA | Radar 81 | 5D/20D vol 0.69x | Up/down vol 0.85x
+#5 PNB | EARLY BASE | Price ₹150.39 | 20D resistance ₹156.49 | Trigger ₹156.80 | 3.9% below resistance | RSI 61 | +0.6% vs 20-DMA | Radar 79 | 5D/20D vol 0.73x | Up/down vol 1.83x
 
-#6 MANKIND | EARLY BASE | Price ₹2733.90 | 20D resistance ₹2789.70 | Trigger ₹2795.28 | 2.0% below resistance | RSI 62 | +1.6% vs 20-DMA | Radar 81 | 5D/20D vol 0.71x | Up/down vol 2.56x
+#6 CHOICEIN | EARLY BASE | Price ₹769.95 | 20D resistance ₹785.00 | Trigger ₹786.57 | 1.9% below resistance | RSI 61 | +2.2% vs 20-DMA | Radar 79 | 5D/20D vol 0.99x | Up/down vol 3.11x
 
-#7 PNB | EARLY BASE | Price ₹151.48 | 20D resistance ₹156.49 | Trigger ₹156.80 | 3.2% below resistance | RSI 63 | +1.6% vs 20-DMA | Radar 81 | 5D/20D vol 0.76x | Up/down vol 2.31x
+#7 POONAWALLA | EARLY BASE | Price ₹507.45 | 20D resistance ₹532.30 | Trigger ₹533.36 | 4.7% below resistance | RSI 57 | +0.8% vs 20-DMA | Radar 79 | 5D/20D vol 0.77x | Up/down vol 1.40x
 
-#8 INDIGO | EARLY BASE | Price ₹5655.00 | 20D resistance ₹5765.00 | Trigger ₹5776.53 | 1.9% below resistance | RSI 61 | +1.1% vs 20-DMA | Radar 80 | 5D/20D vol 0.77x | Up/down vol 0.69x
+#8 PERSISTENT | EARLY BASE | Price ₹6365.00 | 20D resistance ₹6505.00 | Trigger ₹6518.01 | 2.2% below resistance | RSI 59 | +2.8% vs 20-DMA | Radar 79 | 5D/20D vol 0.92x | Up/down vol 2.42x
 
 Wait for a closing breakout with strong volume confirmation.
 No entry, stop-loss or target is issued at the early-base stage.
 
 🔭 PRE-BREAKOUT RADAR — EARLY WARNING, NOT A BUY SIGNAL
 
-#1 WELSPUNLIV | Price ₹291.05 | Resistance ₹293.90 | Trigger ₹294.78 | 1.0% below resistance | RSI 67 | Base score 92
-#2 RKFORGE | Price ₹825.65 | Resistance ₹830.00 | Trigger ₹832.49 | 0.5% below resistance | RSI 65 | Base score 89
-#3 ATHERENERG | Price ₹2036.00 | Resistance ₹2063.60 | Trigger ₹2069.79 | 1.3% below resistance | RSI 64 | Base score 89
-#4 MOTILALOFS | Price ₹1279.60 | Resistance ₹1290.90 | Trigger ₹1294.77 | 0.9% below resistance | RSI 70 | Base score 89
-#5 ANANDRATHI | Price ₹2432.50 | Resistance ₹2478.40 | Trigger ₹2485.84 | 1.9% below resistance | RSI 66 | Base score 87
+#1 MCX | Price ₹4097.00 | Resistance ₹4178.90 | Trigger ₹4191.44 | 2.0% below resistance | RSI 66 | Base score 88
+#2 RKFORGE | Price ₹835.35 | Resistance ₹843.75 | Trigger ₹846.28 | 1.0% below resistance | RSI 67 | Base score 88
+#3 ICICIBANK | Price ₹1673.30 | Resistance ₹1685.10 | Trigger ₹1690.16 | 0.7% below resistance | RSI 65 | Base score 88
+#4 ATHERENERG | Price ₹2022.10 | Resistance ₹2063.60 | Trigger ₹2069.79 | 2.0% below resistance | RSI 63 | Base score 88
+#5 ETERNAL | Price ₹406.90 | Resistance ₹410.00 | Trigger ₹411.23 | 0.8% below resistance | RSI 74 | Base score 88
 
 🔥 EARLY IGNITION — FIRST BREAKOUT CANDLE, PROVISIONAL UNTIL DAILY CLOSE
 
