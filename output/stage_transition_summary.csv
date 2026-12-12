@@ -4,10 +4,10 @@ BREAKOUT,PRE-BREAKOUT,6,6,Observed transitions among tracked top candidates only
 BREAKOUT,WATCH,7,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 EARLY_BASE,BREAKOUT,5,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 EARLY_BASE,PRE-BREAKOUT,6,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-EARLY_BASE,WATCH,8,8,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+EARLY_BASE,WATCH,9,9,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 PRE-BREAKOUT,BREAKOUT,5,4,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 PRE-BREAKOUT,EARLY_BASE,8,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-PRE-BREAKOUT,WATCH,19,17,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+PRE-BREAKOUT,WATCH,20,18,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 WATCH,BREAKOUT,6,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 WATCH,EARLY_BASE,6,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-WATCH,PRE-BREAKOUT,21,16,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+WATCH,PRE-BREAKOUT,22,17,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
