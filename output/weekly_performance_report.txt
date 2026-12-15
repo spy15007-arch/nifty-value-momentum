@@ -1,5 +1,5 @@
 WEEKLY VALUE-MOMENTUM PERFORMANCE
-Latest scan date in report: 2026-12-14
+Latest scan date in report: 2026-12-15
 Coverage: most recent 4 scan week(s); weeks begin Monday.
 
 Weekly cohorts: scan-time price versus subsequent daily closing prices.
@@ -8,54 +8,54 @@ Pending observations have not yet reached the stated forward horizon.
 
 Week start | Signal | Horizon | Signals | Matured | Pending | Win % | Avg % | Median %
 ----------------------------------------------------------------------------------------------
-2026-12-14 | BREAKOUT | 1D | 1 | 0 | 1 | n/a | n/a | n/a
+2026-12-14 | BREAKOUT | 1D | 1 | 1 | 0 | 100.00 | 1.57 | 1.57
 2026-12-14 | BREAKOUT | 3D | 1 | 0 | 1 | n/a | n/a | n/a
 2026-12-14 | BREAKOUT | 5D | 1 | 0 | 1 | n/a | n/a | n/a
 2026-12-14 | BREAKOUT | 10D | 1 | 0 | 1 | n/a | n/a | n/a
-2026-12-14 | EARLY_BASE | 1D | 5 | 0 | 5 | n/a | n/a | n/a
-2026-12-14 | EARLY_BASE | 3D | 5 | 0 | 5 | n/a | n/a | n/a
-2026-12-14 | EARLY_BASE | 5D | 5 | 0 | 5 | n/a | n/a | n/a
-2026-12-14 | EARLY_BASE | 10D | 5 | 0 | 5 | n/a | n/a | n/a
-2026-12-14 | PRE-BREAKOUT | 1D | 6 | 0 | 6 | n/a | n/a | n/a
-2026-12-14 | PRE-BREAKOUT | 3D | 6 | 0 | 6 | n/a | n/a | n/a
-2026-12-14 | PRE-BREAKOUT | 5D | 6 | 0 | 6 | n/a | n/a | n/a
-2026-12-14 | PRE-BREAKOUT | 10D | 6 | 0 | 6 | n/a | n/a | n/a
-2026-12-14 | WATCH | 1D | 3 | 0 | 3 | n/a | n/a | n/a
-2026-12-14 | WATCH | 3D | 3 | 0 | 3 | n/a | n/a | n/a
-2026-12-14 | WATCH | 5D | 3 | 0 | 3 | n/a | n/a | n/a
-2026-12-14 | WATCH | 10D | 3 | 0 | 3 | n/a | n/a | n/a
+2026-12-14 | EARLY_BASE | 1D | 8 | 5 | 3 | 40.00 | 0.12 | -0.87
+2026-12-14 | EARLY_BASE | 3D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | EARLY_BASE | 5D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | EARLY_BASE | 10D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | PRE-BREAKOUT | 1D | 8 | 6 | 2 | 66.67 | -0.53 | 0.50
+2026-12-14 | PRE-BREAKOUT | 3D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | PRE-BREAKOUT | 5D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | PRE-BREAKOUT | 10D | 8 | 0 | 8 | n/a | n/a | n/a
+2026-12-14 | WATCH | 1D | 11 | 3 | 8 | 100.00 | 1.18 | 0.89
+2026-12-14 | WATCH | 3D | 11 | 0 | 11 | n/a | n/a | n/a
+2026-12-14 | WATCH | 5D | 11 | 0 | 11 | n/a | n/a | n/a
+2026-12-14 | WATCH | 10D | 11 | 0 | 11 | n/a | n/a | n/a
 2026-12-07 | BREAKOUT | 1D | 7 | 7 | 0 | 42.86 | 0.10 | -0.45
-2026-12-07 | BREAKOUT | 3D | 7 | 5 | 2 | 40.00 | 0.08 | -0.06
-2026-12-07 | BREAKOUT | 5D | 7 | 3 | 4 | 33.33 | -0.56 | -1.33
+2026-12-07 | BREAKOUT | 3D | 7 | 7 | 0 | 57.14 | 0.40 | 0.69
+2026-12-07 | BREAKOUT | 5D | 7 | 4 | 3 | 50.00 | 0.10 | 0.03
 2026-12-07 | BREAKOUT | 10D | 7 | 0 | 7 | n/a | n/a | n/a
-2026-12-07 | EARLY_BASE | 1D | 27 | 27 | 0 | 51.85 | 0.10 | 0.04
-2026-12-07 | EARLY_BASE | 3D | 27 | 15 | 12 | 46.67 | 0.05 | -0.02
-2026-12-07 | EARLY_BASE | 5D | 27 | 5 | 22 | 100.00 | 3.85 | 4.19
+2026-12-07 | EARLY_BASE | 1D | 27 | 27 | 0 | 62.96 | 0.18 | 0.26
+2026-12-07 | EARLY_BASE | 3D | 27 | 20 | 7 | 50.00 | 0.49 | 0.10
+2026-12-07 | EARLY_BASE | 5D | 27 | 10 | 17 | 80.00 | 3.04 | 2.17
 2026-12-07 | EARLY_BASE | 10D | 27 | 0 | 27 | n/a | n/a | n/a
-2026-12-07 | PRE-BREAKOUT | 1D | 26 | 26 | 0 | 57.69 | -0.03 | 0.09
-2026-12-07 | PRE-BREAKOUT | 3D | 26 | 14 | 12 | 64.29 | -0.22 | 0.13
-2026-12-07 | PRE-BREAKOUT | 5D | 26 | 3 | 23 | 66.67 | 0.39 | 0.27
+2026-12-07 | PRE-BREAKOUT | 1D | 26 | 26 | 0 | 61.54 | 0.11 | 0.23
+2026-12-07 | PRE-BREAKOUT | 3D | 26 | 19 | 7 | 68.42 | 0.00 | 0.14
+2026-12-07 | PRE-BREAKOUT | 5D | 26 | 8 | 18 | 87.50 | 0.81 | 1.09
 2026-12-07 | PRE-BREAKOUT | 10D | 26 | 0 | 26 | n/a | n/a | n/a
-2026-12-07 | WATCH | 1D | 19 | 19 | 0 | 31.58 | -0.51 | -0.53
-2026-12-07 | WATCH | 3D | 19 | 11 | 8 | 36.36 | -0.32 | -0.47
-2026-12-07 | WATCH | 5D | 19 | 4 | 15 | 50.00 | 0.62 | 0.59
+2026-12-07 | WATCH | 1D | 19 | 19 | 0 | 31.58 | -0.46 | -0.53
+2026-12-07 | WATCH | 3D | 19 | 14 | 5 | 35.71 | -1.10 | -0.71
+2026-12-07 | WATCH | 5D | 19 | 8 | 11 | 62.50 | 0.63 | 1.55
 2026-12-07 | WATCH | 10D | 19 | 0 | 19 | n/a | n/a | n/a
 2026-11-30 | BREAKOUT | 1D | 8 | 8 | 0 | 50.00 | 0.41 | 0.54
 2026-11-30 | BREAKOUT | 3D | 8 | 8 | 0 | 75.00 | 0.99 | 0.22
 2026-11-30 | BREAKOUT | 5D | 8 | 8 | 0 | 50.00 | 1.38 | 1.35
-2026-11-30 | BREAKOUT | 10D | 8 | 3 | 5 | 66.67 | 5.50 | 9.27
+2026-11-30 | BREAKOUT | 10D | 8 | 5 | 3 | 60.00 | 4.63 | 8.10
 2026-11-30 | EARLY_BASE | 1D | 23 | 23 | 0 | 73.91 | 0.75 | 0.69
 2026-11-30 | EARLY_BASE | 3D | 23 | 23 | 0 | 82.61 | 1.48 | 1.72
 2026-11-30 | EARLY_BASE | 5D | 23 | 23 | 0 | 73.91 | 1.58 | 0.49
-2026-11-30 | EARLY_BASE | 10D | 23 | 4 | 19 | 75.00 | 4.11 | 5.81
+2026-11-30 | EARLY_BASE | 10D | 23 | 9 | 14 | 77.78 | 2.22 | 2.23
 2026-11-30 | PRE-BREAKOUT | 1D | 25 | 25 | 0 | 44.00 | 0.18 | -0.32
 2026-11-30 | PRE-BREAKOUT | 3D | 25 | 25 | 0 | 72.00 | 1.82 | 1.98
 2026-11-30 | PRE-BREAKOUT | 5D | 25 | 25 | 0 | 72.00 | 2.12 | 2.16
-2026-11-30 | PRE-BREAKOUT | 10D | 25 | 3 | 22 | 66.67 | 2.85 | 3.61
+2026-11-30 | PRE-BREAKOUT | 10D | 25 | 8 | 17 | 50.00 | 1.37 | 1.79
 2026-11-30 | WATCH | 1D | 19 | 19 | 0 | 57.89 | 0.61 | 0.86
 2026-11-30 | WATCH | 3D | 19 | 19 | 0 | 73.68 | 1.47 | 1.21
 2026-11-30 | WATCH | 5D | 19 | 19 | 0 | 57.89 | 1.17 | 0.73
-2026-11-30 | WATCH | 10D | 19 | 4 | 15 | 50.00 | 1.62 | 1.60
+2026-11-30 | WATCH | 10D | 19 | 7 | 12 | 42.86 | 1.04 | -0.24
 2026-11-23 | BREAKOUT | 1D | 3 | 3 | 0 | 0.00 | -1.22 | -0.39
 2026-11-23 | BREAKOUT | 3D | 3 | 3 | 0 | 66.67 | -1.23 | 0.20
 2026-11-23 | BREAKOUT | 5D | 3 | 3 | 0 | 33.33 | -0.91 | -0.28
@@ -76,13 +76,13 @@ Week start | Signal | Horizon | Signals | Matured | Pending | Win % | Avg % | Me
 OBSERVED STAGE TRANSITIONS
 BREAKOUT -> EARLY_BASE: 2 transition(s), 2 unique symbol(s)
 BREAKOUT -> PRE-BREAKOUT: 6 transition(s), 6 unique symbol(s)
-BREAKOUT -> WATCH: 7 transition(s), 6 unique symbol(s)
+BREAKOUT -> WATCH: 8 transition(s), 7 unique symbol(s)
 EARLY_BASE -> BREAKOUT: 5 transition(s), 5 unique symbol(s)
 EARLY_BASE -> PRE-BREAKOUT: 6 transition(s), 5 unique symbol(s)
-EARLY_BASE -> WATCH: 10 transition(s), 10 unique symbol(s)
+EARLY_BASE -> WATCH: 11 transition(s), 11 unique symbol(s)
 PRE-BREAKOUT -> BREAKOUT: 6 transition(s), 5 unique symbol(s)
-PRE-BREAKOUT -> EARLY_BASE: 8 transition(s), 5 unique symbol(s)
-PRE-BREAKOUT -> WATCH: 20 transition(s), 18 unique symbol(s)
+PRE-BREAKOUT -> EARLY_BASE: 9 transition(s), 6 unique symbol(s)
+PRE-BREAKOUT -> WATCH: 21 transition(s), 19 unique symbol(s)
 WATCH -> BREAKOUT: 6 transition(s), 6 unique symbol(s)
 WATCH -> EARLY_BASE: 6 transition(s), 6 unique symbol(s)
 WATCH -> PRE-BREAKOUT: 23 transition(s), 18 unique symbol(s)
