@@ -2,34 +2,34 @@
 NIFTY 50 + NEXT 50 + MIDCAP 150 + SMALLCAP 250
 📅 DAILY-TIMEFRAME SCAN | BTST / SWING — NOT AN INTRADAY SIGNAL
 
-📊 MARKET SENTIMENT: BEARISH | Nifty 50 -1.12% | Stocks above 20-DMA 39% | above 50-DMA 55%
+📊 MARKET SENTIMENT: BEARISH | Nifty 50 -0.15% | Stocks above 20-DMA 41% | above 50-DMA 56%
 🛡️ RISK MODE: DEFENSIVE — avoid marginal fresh longs.
 
 🎯 ACTIONABLE SETUPS
 
-⭐ #1 <b>ATHERENERG</b> — PRE-BREAKOUT
-Score 74 | Sector 84 | RSI-14 65 | +4.3% vs 20-DMA
-PRICE ₹2054.80 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹2053.28–₹2084.24
-Ideal ₹2067.73 | SL ₹1959.83
-Risk/share ₹107.90 | SL distance 5.2%
-T1 ₹2229.58 | T2 ₹2337.47
-T3 ₹2445.37 | T4 ₹2607.22
+⭐ #1 <b>ETERNAL</b> — PRE-BREAKOUT
+Score 75 | Sector 77 | RSI-14 73 | +7.4% vs 20-DMA
+PRICE ₹412.25 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹411.88–₹418.09
+Ideal ₹414.78 | SL ₹396.98
+Risk/share ₹17.80 | SL distance 4.3%
+T1 ₹441.47 | T2 ₹459.27
+T3 ₹477.06 | T4 ₹503.76
 R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
 👀 WATCH
 
-#1 <b>MINDACORP</b> | WATCH | Score 83 | Price ₹808.20 | LATE-STAGE — WAIT FOR RESET | Zone ₹809.93–₹822.14
+#1 <b>HONASA</b> | WATCH | Score 82 | Price ₹557.55 | WAIT BELOW ZONE | Zone ₹558.20–₹566.61
 
-#2 <b>PVRINOX</b> | WATCH | Score 77 | Price ₹1718.60 | WAIT BELOW ZONE | Zone ₹1738.27–₹1764.47
+#2 <b>PVRINOX</b> | WATCH | Score 77 | Price ₹1738.50 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹1738.27–₹1764.47
 
-#3 <b>GLENMARK</b> | WATCH | Score 76 | Price ₹3117.90 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹3087.49–₹3134.03
+#3 <b>RUBICON</b> | WATCH | Score 80 | Price ₹2159.70 | LATE-STAGE — WAIT FOR RESET | Zone ₹2152.18–₹2184.63
 
-#4 <b>TORNTPHARM</b> | WATCH | Score 70 | Price ₹5183.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹5150.72–₹5228.37
+#4 <b>DIVISLAB</b> | PRE-BREAKOUT | Score 77 | Price ₹12750.00 | WAIT BELOW ZONE | Zone ₹12973.81–₹13169.39
 
-#5 <b>ETERNAL</b> | PRE-BREAKOUT | Score 74 | Price ₹407.00 | WAIT BELOW ZONE | Zone ₹410.59–₹416.78
+#5 <b>MANKIND</b> | WATCH | Score 73 | Price ₹2815.00 | WAIT BELOW ZONE | Zone ₹2835.65–₹2878.40
 
-Qualified: 1 | Watch: 70
+Qualified: 1 | Watch: 67
 
 Quality + Value + Trend + Momentum
 Base + Volume + Relative Strength
@@ -38,32 +38,32 @@ Fresh buying only inside the stated range.
 Do not chase above the range.
 🌱 EARLY BASE RADAR — OBSERVE, NOT A BUY SIGNAL
 
-#1 PVRINOX | EARLY BASE | Price ₹1718.60 | 20D resistance ₹1747.00 | Trigger ₹1750.49 | 1.6% below resistance | RSI 61 | +2.4% vs 20-DMA | Radar 89 | 5D/20D vol 0.78x | Up/down vol 1.72x
+#1 DLF | EARLY BASE | Price ₹807.20 | 20D resistance ₹816.00 | Trigger ₹817.63 | 1.1% below resistance | RSI 62 | +1.3% vs 20-DMA | Radar 87 | 5D/20D vol 0.85x | Up/down vol 2.40x
 
-#2 MARICO | EARLY BASE | Price ₹954.10 | 20D resistance ₹960.90 | Trigger ₹962.82 | 0.7% below resistance | RSI 62 | +2.2% vs 20-DMA | Radar 84 | 5D/20D vol 0.88x | Up/down vol 1.34x
+#2 MARICO | EARLY BASE | Price ₹954.90 | 20D resistance ₹960.90 | Trigger ₹962.82 | 0.6% below resistance | RSI 62 | +2.1% vs 20-DMA | Radar 86 | 5D/20D vol 0.69x | Up/down vol 1.51x
 
-#3 APOLLOHOSP | EARLY BASE | Price ₹9551.50 | 20D resistance ₹9640.00 | Trigger ₹9659.28 | 0.9% below resistance | RSI 69 | +3.3% vs 20-DMA | Radar 83 | 5D/20D vol 0.73x | Up/down vol 2.11x
+#3 AEGISVOPAK | EARLY BASE | Price ₹312.20 | 20D resistance ₹318.45 | Trigger ₹319.09 | 2.0% below resistance | RSI 66 | +4.4% vs 20-DMA | Radar 84 | 5D/20D vol 0.81x | Up/down vol 2.68x
 
-#4 AEGISVOPAK | EARLY BASE | Price ₹309.25 | 20D resistance ₹318.45 | Trigger ₹319.09 | 2.9% below resistance | RSI 65 | +3.9% vs 20-DMA | Radar 82 | 5D/20D vol 0.93x | Up/down vol 2.57x
+#4 APOLLOHOSP | EARLY BASE | Price ₹9582.00 | 20D resistance ₹9645.00 | Trigger ₹9664.29 | 0.7% below resistance | RSI 71 | +3.2% vs 20-DMA | Radar 84 | 5D/20D vol 0.79x | Up/down vol 2.00x
 
-#5 WELSPUNLIV | EARLY BASE | Price ₹285.75 | 20D resistance ₹302.85 | Trigger ₹303.46 | 5.6% below resistance | RSI 59 | +1.6% vs 20-DMA | Radar 81 | 5D/20D vol 0.99x | Up/down vol 4.97x
+#5 LENSKART | EARLY BASE | Price ₹729.35 | 20D resistance ₹752.00 | Trigger ₹753.50 | 3.0% below resistance | RSI 57 | +1.0% vs 20-DMA | Radar 83 | 5D/20D vol 0.61x | Up/down vol 2.09x
 
-#6 EICHERMOT | EARLY BASE | Price ₹8418.00 | 20D resistance ₹8525.00 | Trigger ₹8542.05 | 1.3% below resistance | RSI 68 | +3.0% vs 20-DMA | Radar 80 | 5D/20D vol 0.59x | Up/down vol 3.20x
+#6 AEGISLOG | EARLY BASE | Price ₹1397.70 | 20D resistance ₹1435.40 | Trigger ₹1438.27 | 2.6% below resistance | RSI 60 | +6.0% vs 20-DMA | Radar 83 | 5D/20D vol 0.68x | Up/down vol 1.98x
 
-#7 DLF | EARLY BASE | Price ₹794.45 | 20D resistance ₹816.00 | Trigger ₹817.63 | 2.6% below resistance | RSI 57 | -0.1% vs 20-DMA | Radar 80 | 5D/20D vol 0.86x | Up/down vol 2.12x
+#7 MANKIND | EARLY BASE | Price ₹2815.00 | 20D resistance ₹2849.90 | Trigger ₹2855.60 | 1.2% below resistance | RSI 68 | +3.0% vs 20-DMA | Radar 83 | 5D/20D vol 1.19x | Up/down vol 4.80x
 
-#8 INDHOTEL | EARLY BASE | Price ₹906.60 | 20D resistance ₹934.10 | Trigger ₹935.97 | 2.9% below resistance | RSI 57 | +0.2% vs 20-DMA | Radar 80 | 5D/20D vol 0.85x | Up/down vol 0.91x
+#8 EICHERMOT | EARLY BASE | Price ₹8391.00 | 20D resistance ₹8525.00 | Trigger ₹8542.05 | 1.6% below resistance | RSI 67 | +2.3% vs 20-DMA | Radar 80 | 5D/20D vol 0.60x | Up/down vol 3.66x
 
 Wait for a closing breakout with strong volume confirmation.
 No entry, stop-loss or target is issued at the early-base stage.
 
 🔭 PRE-BREAKOUT RADAR — EARLY WARNING, NOT A BUY SIGNAL
 
-#1 PVRINOX | Price ₹1718.60 | Resistance ₹1747.00 | Trigger ₹1752.24 | 1.6% below resistance | RSI 61 | Base score 89
-#2 DIVISLAB | Price ₹12598.00 | Resistance ₹12990.00 | Trigger ₹13028.97 | 3.0% below resistance | RSI 66 | Base score 89
-#3 MARICO | Price ₹954.10 | Resistance ₹960.90 | Trigger ₹963.78 | 0.7% below resistance | RSI 62 | Base score 87
-#4 ETERNAL | Price ₹407.00 | Resistance ₹412.65 | Trigger ₹413.89 | 1.4% below resistance | RSI 71 | Base score 87
-#5 BOSCHLTD | Price ₹57690.00 | Resistance ₹58900.00 | Trigger ₹59076.70 | 2.1% below resistance | RSI 77 | Base score 87
+#1 DIVISLAB | Price ₹12750.00 | Resistance ₹13039.00 | Trigger ₹13078.12 | 2.2% below resistance | RSI 68 | Base score 90
+#2 SONACOMS | Price ₹999.70 | Resistance ₹1013.40 | Trigger ₹1016.44 | 1.4% below resistance | RSI 68 | Base score 90
+#3 HONASA | Price ₹557.55 | Resistance ₹561.00 | Trigger ₹562.68 | 0.6% below resistance | RSI 63 | Base score 87
+#4 BOSCHLTD | Price ₹57870.00 | Resistance ₹58900.00 | Trigger ₹59076.70 | 1.7% below resistance | RSI 78 | Base score 87
+#5 MARICO | Price ₹954.90 | Resistance ₹960.90 | Trigger ₹963.78 | 0.6% below resistance | RSI 62 | Base score 87
 
 🔥 EARLY IGNITION — FIRST BREAKOUT CANDLE, PROVISIONAL UNTIL DAILY CLOSE
 
