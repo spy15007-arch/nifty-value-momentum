@@ -5,9 +5,9 @@ BREAKOUT,WATCH,8,7,Observed transitions among tracked top candidates only; not a
 EARLY_BASE,BREAKOUT,5,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 EARLY_BASE,PRE-BREAKOUT,6,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 EARLY_BASE,WATCH,12,11,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-PRE-BREAKOUT,BREAKOUT,6,5,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+PRE-BREAKOUT,BREAKOUT,7,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
 PRE-BREAKOUT,EARLY_BASE,9,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-PRE-BREAKOUT,WATCH,23,21,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-WATCH,BREAKOUT,6,6,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-WATCH,EARLY_BASE,8,8,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
-WATCH,PRE-BREAKOUT,26,20,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+PRE-BREAKOUT,WATCH,25,21,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+WATCH,BREAKOUT,8,8,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+WATCH,EARLY_BASE,9,8,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
+WATCH,PRE-BREAKOUT,27,20,Observed transitions among tracked top candidates only; not a full-universe conversion rate or trade-performance measure.
