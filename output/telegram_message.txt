@@ -2,44 +2,54 @@
 NIFTY 50 + NEXT 50 + MIDCAP 150 + SMALLCAP 250
 📅 DAILY-TIMEFRAME SCAN | BTST / SWING — NOT AN INTRADAY SIGNAL
 
-📊 MARKET SENTIMENT: MIXED / NEUTRAL | Nifty 50 +0.27% | Stocks above 20-DMA 44% | above 50-DMA 57%
-⚖️ RISK MODE: SELECTIVE — reduce planned risk and demand confirmation.
+📊 MARKET SENTIMENT: BEARISH | Nifty 50 -0.71% | Stocks above 20-DMA 37% | above 50-DMA 50%
+🛡️ RISK MODE: DEFENSIVE — avoid marginal fresh longs.
 
 🎯 ACTIONABLE SETUPS
 
-🔥 #1 <b>HONASA</b> — BREAKOUT
-Score 83 | Sector 65 | RSI-14 67 | +6.3% vs 20-DMA
-PRICE ₹572.30 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹569.14–₹580.58
-Ideal ₹574.86 | SL ₹542.71
-Risk/share ₹32.15 | SL distance 5.6%
-T1 ₹623.08 | T2 ₹655.23
-T3 ₹687.38 | T4 ₹735.60
+🔥 #1 <b>AUROPHARMA</b> — BREAKOUT
+Score 79 | Sector 100 | RSI-14 65 | +3.8% vs 20-DMA
+PRICE ₹1948.00 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹1946.62–₹1985.75
+Ideal ₹1966.18 | SL ₹1880.66
+Risk/share ₹85.52 | SL distance 4.3%
+T1 ₹2094.46 | T2 ₹2179.99
+T3 ₹2265.51 | T4 ₹2393.79
 R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
-🔥 #2 <b>GRANULES</b> — BREAKOUT
-Score 76 | Sector 100 | RSI-14 62 | +4.1% vs 20-DMA
-PRICE ₹872.05 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹864.56–₹881.93
-Ideal ₹873.24 | SL ₹837.75
-Risk/share ₹35.49 | SL distance 4.1%
-T1 ₹926.48 | T2 ₹961.97
-T3 ₹997.46 | T4 ₹1050.70
+🔥 #2 <b>ACUTAAS</b> — BREAKOUT
+Score 79 | Sector 100 | RSI-14 67 | +4.2% vs 20-DMA
+PRICE ₹4361.00 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹4360.39–₹4448.03
+Ideal ₹4404.21 | SL ₹4181.12
+Risk/share ₹223.09 | SL distance 5.1%
+T1 ₹4738.85 | T2 ₹4961.94
+T3 ₹5185.04 | T4 ₹5519.68
+R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+
+🔥 #3 <b>AETHER</b> — BREAKOUT
+Score 74 | Sector 48 | RSI-14 70 | +8.2% vs 20-DMA
+PRICE ₹2029.90 | ENTRY STATUS: IN RANGE
+BUY RANGE ₹2026.82–₹2067.55
+Ideal ₹2047.18 | SL ₹1918.86
+Risk/share ₹128.33 | SL distance 6.3%
+T1 ₹2239.68 | T2 ₹2368.00
+T3 ₹2496.33 | T4 ₹2688.82
 R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
 
 👀 WATCH
 
-#1 <b>NYKAA</b> | WATCH | Score 77 | Price ₹385.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹382.63–₹388.40
+#1 <b>ANURAS</b> | WATCH | Score 72 | Price ₹1437.50 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹1431.01–₹1452.58
 
-#2 <b>BOSCHLTD</b> | WATCH | Score 80 | Price ₹59100.00 | LATE-STAGE — WAIT FOR RESET | Zone ₹58605.50–₹59489.00
+#2 <b>NYKAA</b> | PRE-BREAKOUT | Score 74 | Price ₹381.95 | WAIT BELOW ZONE | Zone ₹385.06–₹390.87
 
-#3 <b>AUROPHARMA</b> | PRE-BREAKOUT | Score 76 | Price ₹1929.40 | WAIT BELOW ZONE | Zone ₹1946.62–₹1975.96
+#3 <b>COFORGE</b> | PRE-BREAKOUT | Score 75 | Price ₹2284.90 | WAIT BELOW ZONE | Zone ₹2318.35–₹2353.30
 
-#4 <b>ETERNAL</b> | PRE-BREAKOUT | Score 76 | Price ₹410.25 | WAIT BELOW ZONE | Zone ₹411.88–₹418.09
+#4 <b>APOLLOHOSP</b> | PRE-BREAKOUT | Score 72 | Price ₹9624.50 | WAIT BELOW ZONE | Zone ₹9671.40–₹9817.20
 
-#5 <b>KALYANKJIL</b> | WATCH | Score 75 | Price ₹725.80 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹722.07–₹732.96
+#5 <b>FORCEMOT</b> | WATCH | Score 79 | Price ₹26095.00 | LATE-STAGE — WAIT FOR RESET | Zone ₹26163.53–₹26557.95
 
-Qualified: 2 | Watch: 74
+Qualified: 3 | Watch: 63
 
 Quality + Value + Trend + Momentum
 Base + Volume + Relative Strength
@@ -48,36 +58,36 @@ Fresh buying only inside the stated range.
 Do not chase above the range.
 🌱 EARLY BASE RADAR — OBSERVE, NOT A BUY SIGNAL
 
-#1 AEGISVOPAK | EARLY BASE | Price ₹312.35 | 20D resistance ₹318.45 | Trigger ₹319.09 | 1.9% below resistance | RSI 67 | +3.9% vs 20-DMA | Radar 86 | 5D/20D vol 0.82x | Up/down vol 2.60x
+#1 MOTILALOFS | EARLY BASE | Price ₹1309.90 | 20D resistance ₹1330.00 | Trigger ₹1332.66 | 1.5% below resistance | RSI 66 | +4.2% vs 20-DMA | Radar 85 | 5D/20D vol 1.02x | Up/down vol 1.86x
 
-#2 LENSKART | EARLY BASE | Price ₹729.30 | 20D resistance ₹752.00 | Trigger ₹753.50 | 3.0% below resistance | RSI 57 | +1.0% vs 20-DMA | Radar 83 | 5D/20D vol 0.96x | Up/down vol 2.36x
+#2 FSL | EARLY BASE | Price ₹298.80 | 20D resistance ₹302.60 | Trigger ₹303.21 | 1.3% below resistance | RSI 57 | +2.9% vs 20-DMA | Radar 84 | 5D/20D vol 0.82x | Up/down vol 3.50x
 
-#3 EICHERMOT | EARLY BASE | Price ₹8411.00 | 20D resistance ₹8525.00 | Trigger ₹8542.05 | 1.3% below resistance | RSI 66 | +2.3% vs 20-DMA | Radar 82 | 5D/20D vol 0.67x | Up/down vol 3.40x
+#3 MCX | EARLY BASE | Price ₹4049.00 | 20D resistance ₹4178.90 | Trigger ₹4187.26 | 3.1% below resistance | RSI 58 | +1.3% vs 20-DMA | Radar 83 | 5D/20D vol 1.02x | Up/down vol 1.86x
 
-#4 PVRINOX | EARLY BASE | Price ₹1712.70 | 20D resistance ₹1752.40 | Trigger ₹1755.90 | 2.3% below resistance | RSI 59 | +1.9% vs 20-DMA | Radar 81 | 5D/20D vol 1.14x | Up/down vol 1.65x
+#4 GROWW | EARLY BASE | Price ₹240.87 | 20D resistance ₹247.00 | Trigger ₹247.49 | 2.5% below resistance | RSI 64 | +4.0% vs 20-DMA | Radar 83 | 5D/20D vol 0.87x | Up/down vol 3.21x
 
-#5 PERSISTENT | EARLY BASE | Price ₹6429.00 | 20D resistance ₹6505.00 | Trigger ₹6518.01 | 1.2% below resistance | RSI 59 | +2.2% vs 20-DMA | Radar 81 | 5D/20D vol 0.64x | Up/down vol 3.48x
+#5 MARICO | EARLY BASE | Price ₹953.40 | 20D resistance ₹972.00 | Trigger ₹973.94 | 1.9% below resistance | RSI 59 | +1.4% vs 20-DMA | Radar 82 | 5D/20D vol 0.69x | Up/down vol 1.63x
 
-#6 FLUOROCHEM | EARLY BASE | Price ₹5607.50 | 20D resistance ₹5750.00 | Trigger ₹5761.50 | 2.5% below resistance | RSI 70 | +7.5% vs 20-DMA | Radar 81 | 5D/20D vol 0.72x | Up/down vol 2.68x
+#6 EICHERMOT | EARLY BASE | Price ₹8380.50 | 20D resistance ₹8525.00 | Trigger ₹8542.05 | 1.7% below resistance | RSI 64 | +1.8% vs 20-DMA | Radar 82 | 5D/20D vol 0.75x | Up/down vol 2.65x
 
-#7 FSL | EARLY BASE | Price ₹295.95 | 20D resistance ₹302.60 | Trigger ₹303.21 | 2.2% below resistance | RSI 55 | +2.3% vs 20-DMA | Radar 80 | 5D/20D vol 0.59x | Up/down vol 5.13x
+#7 PERSISTENT | EARLY BASE | Price ₹6337.00 | 20D resistance ₹6505.00 | Trigger ₹6518.01 | 2.6% below resistance | RSI 55 | +0.5% vs 20-DMA | Radar 81 | 5D/20D vol 0.77x | Up/down vol 2.43x
 
-#8 PRIVISCL | EARLY BASE | Price ₹3983.30 | 20D resistance ₹4010.00 | Trigger ₹4018.02 | 0.7% below resistance | RSI 73 | +5.1% vs 20-DMA | Radar 79 | 5D/20D vol 1.00x | Up/down vol 2.69x
+#8 POONAWALLA | EARLY BASE | Price ₹538.55 | 20D resistance ₹544.50 | Trigger ₹545.59 | 1.1% below resistance | RSI 66 | +5.0% vs 20-DMA | Radar 81 | 5D/20D vol 1.09x | Up/down vol 0.93x
 
 Wait for a closing breakout with strong volume confirmation.
 No entry, stop-loss or target is issued at the early-base stage.
 
 🔭 PRE-BREAKOUT RADAR — EARLY WARNING, NOT A BUY SIGNAL
 
-#1 DIVISLAB | Price ₹12655.00 | Resistance ₹13039.00 | Trigger ₹13078.12 | 2.9% below resistance | RSI 66 | Base score 89
-#2 PPLPHARMA | Price ₹273.77 | Resistance ₹276.40 | Trigger ₹277.23 | 1.0% below resistance | RSI 71 | Base score 88
-#3 ETERNAL | Price ₹410.25 | Resistance ₹413.95 | Trigger ₹415.19 | 0.9% below resistance | RSI 71 | Base score 88
-#4 AUROPHARMA | Price ₹1929.40 | Resistance ₹1956.40 | Trigger ₹1962.27 | 1.4% below resistance | RSI 63 | Base score 87
-#5 MANKIND | Price ₹2832.50 | Resistance ₹2849.90 | Trigger ₹2858.45 | 0.6% below resistance | RSI 70 | Base score 87
+#1 SAILIFE | Price ₹2149.30 | Resistance ₹2184.00 | Trigger ₹2190.55 | 1.6% below resistance | RSI 75 | Base score 89
+#2 CYIENT | Price ₹1467.40 | Resistance ₹1483.50 | Trigger ₹1487.95 | 1.1% below resistance | RSI 69 | Base score 88
+#3 SONACOMS | Price ₹984.70 | Resistance ₹1013.40 | Trigger ₹1016.44 | 2.8% below resistance | RSI 61 | Base score 88
+#4 COFORGE | Price ₹2284.90 | Resistance ₹2330.00 | Trigger ₹2336.99 | 1.9% below resistance | RSI 63 | Base score 88
+#5 DIVISLAB | Price ₹12580.00 | Resistance ₹13039.00 | Trigger ₹13078.12 | 3.5% below resistance | RSI 63 | Base score 88
 
 🔥 EARLY IGNITION — FIRST BREAKOUT CANDLE, PROVISIONAL UNTIL DAILY CLOSE
 
-#1 MEDANTA | Price ₹1596.20 | Resistance ₹1568.80 | Volume 3.01x | Candle close-position 73% | RSI 69 | Entry zone ₹1573.51–₹1584.49 | SL ₹1529.58
+No first-breakout candidates passed volume, candle-strength and quality confirmation.
 
 At the 3:20 PM scan, treat ignition alerts as provisional; confirm the daily close before acting.
 Do not chase if price moves above the stated entry zone.
