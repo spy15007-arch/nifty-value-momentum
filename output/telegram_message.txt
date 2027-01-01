@@ -2,74 +2,31 @@
 NIFTY 50 + NEXT 50 + MIDCAP 150 + SMALLCAP 250
 📅 DAILY-TIMEFRAME SCAN | BTST / SWING — NOT AN INTRADAY SIGNAL
 
-📊 MARKET SENTIMENT: MIXED / NEUTRAL | Nifty 50 +0.74% | Stocks above 20-DMA 27% | above 50-DMA 41%
-⚖️ RISK MODE: SELECTIVE — reduce planned risk and demand confirmation.
+📊 MARKET SENTIMENT: BEARISH | Nifty 50 -0.05% | Stocks above 20-DMA 30% | above 50-DMA 41%
+🛡️ RISK MODE: DEFENSIVE — avoid marginal fresh longs.
 
 🎯 ACTIONABLE SETUPS
 
-⭐ #1 <b>ETERNAL</b> — PRE-BREAKOUT
-Score 75 | Sector 82 | RSI-14 67 | +3.4% vs 20-DMA
-PRICE ₹415.50 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹413.42–₹419.66
-Ideal ₹416.33 | SL ₹402.76
-Risk/share ₹13.57 | SL distance 3.3%
-T1 ₹436.69 | T2 ₹450.26
-T3 ₹463.83 | T4 ₹484.18
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+NO HIGH-QUALITY SETUP TODAY.
 
-⭐ #2 <b>NYKAA</b> — PRE-BREAKOUT
-Score 73 | Sector 82 | RSI-14 61 | +2.7% vs 20-DMA
-PRICE ₹385.35 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹385.06–₹390.87
-Ideal ₹387.77 | SL ₹371.33
-Risk/share ₹16.45 | SL distance 4.2%
-T1 ₹412.45 | T2 ₹428.90
-T3 ₹445.35 | T4 ₹470.02
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+Market/stock conditions do not
+justify a fresh trade.
 
-⭐ #3 <b>EICHERMOT</b> — PRE-BREAKOUT
-Score 71 | Sector 86 | RSI-14 65 | +2.2% vs 20-DMA
-PRICE ₹8508.00 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹8487.35–₹8615.30
-Ideal ₹8547.06 | SL ₹8264.95
-Risk/share ₹282.11 | SL distance 3.3%
-T1 ₹8970.23 | T2 ₹9252.34
-T3 ₹9534.46 | T4 ₹9957.63
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
-
-⭐ #4 <b>IOC</b> — PRE-BREAKOUT
-Score 73 | Sector 70 | RSI-14 62 | +2.5% vs 20-DMA
-PRICE ₹146.55 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹146.43–₹148.64
-Ideal ₹147.46 | SL ₹142.76
-Risk/share ₹4.70 | SL distance 3.2%
-T1 ₹154.52 | T2 ₹159.22
-T3 ₹163.93 | T4 ₹170.98
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
-
-⭐ #5 <b>HONASA</b> — PRE-BREAKOUT
-Score 74 | Sector 55 | RSI-14 65 | +4.9% vs 20-DMA
-PRICE ₹582.00 | ENTRY STATUS: IN RANGE
-BUY RANGE ₹581.28–₹590.04
-Ideal ₹585.37 | SL ₹549.97
-Risk/share ₹35.40 | SL distance 6.0%
-T1 ₹638.47 | T2 ₹673.87
-T3 ₹709.26 | T4 ₹762.36
-R:R 1:1.5 / 1:2.5 / 1:3.5 / 1:5.0
+NO-TRADE IS A VALID SIGNAL.
 
 👀 WATCH
 
-#1 <b>DIVISLAB</b> | PRE-BREAKOUT | Score 78 | Price ₹13061.00 | WAIT BELOW ZONE | Zone ₹13231.51–₹13430.98
+#1 <b>ETERNAL</b> | WATCH | Score 75 | Price ₹418.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹414.92–₹421.17
 
-#2 <b>FORCEMOT</b> | WATCH | Score 77 | Price ₹27155.00 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹26964.50–₹27371.00
+#2 <b>DIVISLAB</b> | PRE-BREAKOUT | Score 77 | Price ₹13108.00 | WAIT BELOW ZONE | Zone ₹13231.51–₹13430.98
 
-#3 <b>SONACOMS</b> | PRE-BREAKOUT | Score 74 | Price ₹1026.25 | WAIT BELOW ZONE | Zone ₹1028.83–₹1044.34
+#3 <b>NYKAA</b> | WATCH | Score 73 | Price ₹387.40 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹385.06–₹390.87
 
-#4 <b>MOTILALOFS</b> | PRE-BREAKOUT | Score 74 | Price ₹1348.20 | WAIT BELOW ZONE | Zone ₹1352.11–₹1372.49
+#4 <b>PPLPHARMA</b> | WATCH | Score 74 | Price ₹276.95 | IN RANGE; AWAIT SETUP CONFIRMATION | Zone ₹275.02–₹279.16
 
-#5 <b>SANSERA</b> | PRE-BREAKOUT | Score 75 | Price ₹5487.70 | WAIT BELOW ZONE | Zone ₹5582.94–₹5667.11
+#5 <b>SONACOMS</b> | PRE-BREAKOUT | Score 72 | Price ₹1023.20 | WAIT BELOW ZONE | Zone ₹1028.83–₹1044.34
 
-Qualified: 5 | Watch: 66
+Qualified: 0 | Watch: 68
 
 Quality + Value + Trend + Momentum
 Base + Volume + Relative Strength
@@ -78,36 +35,36 @@ Fresh buying only inside the stated range.
 Do not chase above the range.
 🌱 EARLY BASE RADAR — OBSERVE, NOT A BUY SIGNAL
 
-#1 PPLPHARMA | EARLY BASE | Price ₹270.61 | 20D resistance ₹276.40 | Trigger ₹276.95 | 2.1% below resistance | RSI 61 | +2.3% vs 20-DMA | Radar 85 | 5D/20D vol 0.60x | Up/down vol 1.71x
+#1 GLENMARK | EARLY BASE | Price ₹3374.20 | 20D resistance ₹3412.50 | Trigger ₹3419.32 | 1.1% below resistance | RSI 71 | +5.9% vs 20-DMA | Radar 84 | 5D/20D vol 0.79x | Up/down vol 2.23x
 
-#2 RKFORGE | EARLY BASE | Price ₹916.00 | 20D resistance ₹930.90 | Trigger ₹932.76 | 1.6% below resistance | RSI 64 | +5.0% vs 20-DMA | Radar 85 | 5D/20D vol 0.78x | Up/down vol 2.47x
+#2 APOLLOHOSP | EARLY BASE | Price ₹9625.00 | 20D resistance ₹9720.00 | Trigger ₹9739.44 | 1.0% below resistance | RSI 65 | +1.6% vs 20-DMA | Radar 82 | 5D/20D vol 0.62x | Up/down vol 1.26x
 
-#3 APOLLOHOSP | EARLY BASE | Price ₹9592.00 | 20D resistance ₹9720.00 | Trigger ₹9739.44 | 1.3% below resistance | RSI 63 | +1.4% vs 20-DMA | Radar 81 | 5D/20D vol 0.72x | Up/down vol 1.39x
+#3 360ONE | EARLY BASE | Price ₹1292.40 | 20D resistance ₹1313.30 | Trigger ₹1315.93 | 1.6% below resistance | RSI 60 | +2.4% vs 20-DMA | Radar 82 | 5D/20D vol 0.86x | Up/down vol 1.88x
 
-#4 360ONE | EARLY BASE | Price ₹1292.00 | 20D resistance ₹1313.30 | Trigger ₹1315.93 | 1.6% below resistance | RSI 60 | +2.7% vs 20-DMA | Radar 81 | 5D/20D vol 0.88x | Up/down vol 1.57x
+#4 ITCHOTELS | EARLY BASE | Price ₹203.67 | 20D resistance ₹207.35 | Trigger ₹207.76 | 1.8% below resistance | RSI 65 | +1.9% vs 20-DMA | Radar 81 | 5D/20D vol 0.96x | Up/down vol 2.90x
 
-#5 GLENMARK | EARLY BASE | Price ₹3346.30 | 20D resistance ₹3412.50 | Trigger ₹3419.32 | 1.9% below resistance | RSI 69 | +5.8% vs 20-DMA | Radar 80 | 5D/20D vol 0.77x | Up/down vol 2.26x
+#5 NEULANDLAB | EARLY BASE | Price ₹23340.00 | 20D resistance ₹24000.00 | Trigger ₹24048.00 | 2.8% below resistance | RSI 61 | +2.4% vs 20-DMA | Radar 81 | 5D/20D vol 0.68x | Up/down vol 2.02x
 
-#6 MANKIND | EARLY BASE | Price ₹2837.90 | 20D resistance ₹2864.70 | Trigger ₹2870.43 | 0.9% below resistance | RSI 61 | +1.6% vs 20-DMA | Radar 79 | 5D/20D vol 0.86x | Up/down vol 1.95x
+#6 MANKIND | EARLY BASE | Price ₹2837.60 | 20D resistance ₹2864.70 | Trigger ₹2870.43 | 0.9% below resistance | RSI 60 | +1.4% vs 20-DMA | Radar 80 | 5D/20D vol 0.91x | Up/down vol 1.65x
 
-#7 NEULANDLAB | EARLY BASE | Price ₹23090.00 | 20D resistance ₹24000.00 | Trigger ₹24048.00 | 3.8% below resistance | RSI 58 | +1.7% vs 20-DMA | Radar 79 | 5D/20D vol 0.68x | Up/down vol 2.10x
+#7 KOTAKBANK | EARLY BASE | Price ₹518.65 | 20D resistance ₹537.05 | Trigger ₹538.12 | 3.4% below resistance | RSI 56 | +0.2% vs 20-DMA | Radar 79 | 5D/20D vol 0.92x | Up/down vol 0.82x
 
-#8 ITCHOTELS | EARLY BASE | Price ₹201.14 | 20D resistance ₹207.35 | Trigger ₹207.76 | 3.0% below resistance | RSI 62 | +0.7% vs 20-DMA | Radar 79 | 5D/20D vol 0.83x | Up/down vol 3.33x
+#8 LENSKART | EARLY BASE | Price ₹725.95 | 20D resistance ₹745.00 | Trigger ₹746.49 | 2.6% below resistance | RSI 53 | +0.8% vs 20-DMA | Radar 78 | 5D/20D vol 1.30x | Up/down vol 1.76x
 
 Wait for a closing breakout with strong volume confirmation.
 No entry, stop-loss or target is issued at the early-base stage.
 
 🔭 PRE-BREAKOUT RADAR — EARLY WARNING, NOT A BUY SIGNAL
 
-#1 SONACOMS | Price ₹1026.25 | Resistance ₹1034.00 | Trigger ₹1037.10 | 0.7% below resistance | RSI 66 | Base score 90
-#2 DIVISLAB | Price ₹13061.00 | Resistance ₹13298.00 | Trigger ₹13337.89 | 1.8% below resistance | RSI 66 | Base score 90
-#3 MOTILALOFS | Price ₹1348.20 | Resistance ₹1358.90 | Trigger ₹1362.98 | 0.8% below resistance | RSI 69 | Base score 88
-#4 SANSERA | Price ₹5487.70 | Resistance ₹5611.00 | Trigger ₹5627.83 | 2.2% below resistance | RSI 66 | Base score 88
-#5 PPLPHARMA | Price ₹270.61 | Resistance ₹276.40 | Trigger ₹277.23 | 2.1% below resistance | RSI 61 | Base score 87
+#1 DIVISLAB | Price ₹13108.00 | Resistance ₹13298.00 | Trigger ₹13337.89 | 1.4% below resistance | RSI 67 | Base score 91
+#2 GLENMARK | Price ₹3374.20 | Resistance ₹3412.50 | Trigger ₹3422.74 | 1.1% below resistance | RSI 71 | Base score 89
+#3 SONACOMS | Price ₹1023.20 | Resistance ₹1034.00 | Trigger ₹1037.10 | 1.0% below resistance | RSI 65 | Base score 89
+#4 AETHER | Price ₹2160.00 | Resistance ₹2198.00 | Trigger ₹2204.59 | 1.7% below resistance | RSI 69 | Base score 87
+#5 GROWW | Price ₹249.96 | Resistance ₹253.88 | Trigger ₹254.64 | 1.5% below resistance | RSI 64 | Base score 86
 
 🔥 EARLY IGNITION — FIRST BREAKOUT CANDLE, PROVISIONAL UNTIL DAILY CLOSE
 
-No first-breakout candidates passed volume, candle-strength and quality confirmation.
+#1 URBANCO | Price ₹212.93 | Resistance ₹208.90 | Volume 1.83x | Candle close-position 80% | RSI 68 | Entry zone ₹209.53–₹210.99 | SL ₹203.68
 
 At the 3:20 PM scan, treat ignition alerts as provisional; confirm the daily close before acting.
 Do not chase if price moves above the stated entry zone.
